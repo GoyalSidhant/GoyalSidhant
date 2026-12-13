@@ -1,0 +1,27 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '27 8 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count public contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Update graph
+        run: |
+          git add assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh weekly GitHub activity'
+          git push

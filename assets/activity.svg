@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="278" viewBox="0 0 888 278" role="img" aria-labelledby="title">
+  <title id="title">Weekly commits, Sep 20, 2026 – Dec 12, 2026. 1,788 commits  ·  144 pull requests</title>
+  <style>
+    text { font: 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #59636e }
+    .total { font-size: 22px; font-weight: 600 }
+    .total, .count { fill: #1f2328 }
+    rect { fill: #1a8344 }
+    path { stroke: #d1d9e0 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #a1abb6 }
+      .total, .count { fill: #f0f6fc }
+      rect { fill: #3fb950 }
+      path { stroke: #3d444d }
+    }
+  </style>
+  <text class="total" x="24" y="32">1,788 commits  ·  144 pull requests</text>
+  <text x="864" y="31" text-anchor="end">Sep 20, 2026 – Dec 12, 2026</text>
+  <path d="M24 230H864"/>
+  <g text-anchor="middle">
+    <g transform="translate(59 230)">
+      <rect x="-21" y="-0.00" width="42" height="0.00" rx="3"/>
+      <text class="count" y="-10.00">0</text>
+      <text y="27">Sep 20</text>
+    </g>
+    <g transform="translate(129 230)">
+      <rect x="-21" y="-0.89" width="42" height="0.89" rx="3"/>
+      <text class="count" y="-10.89">7</text>
+      <text y="27">Sep 27</text>
+    </g>
+    <g transform="translate(199 230)">
+      <rect x="-21" y="-1.02" width="42" height="1.02" rx="3"/>
+      <text class="count" y="-11.02">8</text>
+      <text y="27">Oct 4</text>
+    </g>
+    <g transform="translate(269 230)">
+      <rect x="-21" y="-0.00" width="42" height="0.00" rx="3"/>
+      <text class="count" y="-10.00">0</text>
+      <text y="27">Oct 11</text>
+    </g>
+    <g transform="translate(339 230)">
+      <rect x="-21" y="-0.89" width="42" height="0.89" rx="3"/>
+      <text class="count" y="-10.89">7</text>
+      <text y="27">Oct 18</text>
+    </g>
+    <g transform="translate(409 230)">
+      <rect x="-21" y="-5.71" width="42" height="5.71" rx="3"/>
+      <text class="count" y="-15.71">45</text>
+      <text y="27">Oct 25</text>
+    </g>
+    <g transform="translate(479 230)">
+      <rect x="-21" y="-3.30" width="42" height="3.30" rx="3"/>
+      <text class="count" y="-13.30">26</text>
+      <text y="27">Nov 1</text>
+    </g>
+    <g transform="translate(549 230)">
+      <rect x="-21" y="-12.06" width="42" height="12.06" rx="3"/>
+      <text class="count" y="-22.06">95</text>
+      <text y="27">Nov 8</text>
+    </g>
+    <g transform="translate(619 230)">
+      <rect x="-21" y="-5.46" width="42" height="5.46" rx="3"/>
+      <text class="count" y="-15.46">43</text>
+      <text y="27">Nov 15</text>
+    </g>
+    <g transform="translate(689 230)">
+      <rect x="-21" y="-144.00" width="42" height="144.00" rx="3"/>
+      <text class="count" y="-154.00">1,134</text>
+      <text y="27">Nov 22</text>
+    </g>
+    <g transform="translate(759 230)">
+      <rect x="-21" y="-40.00" width="42" height="40.00" rx="3"/>
+      <text class="count" y="-50.00">315</text>
+      <text y="27">Nov 29</text>
+    </g>
+    <g transform="translate(829 230)">
+      <rect x="-21" y="-13.71" width="42" height="13.71" rx="3"/>
+      <text class="count" y="-23.71">108</text>
+      <text y="27">Dec 6</text>
+    </g>
+  </g>
+</svg>
